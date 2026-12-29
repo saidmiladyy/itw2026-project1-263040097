@@ -12,7 +12,7 @@ Portofolio pribadi saya berisi foto, video, dokumentasi kegiatan sekolah, dan pr
 
 Saya membuat situs satu halaman ini untuk Project 1 mata kuliah Internet dan Teknologi Web di Program Studi Teknik Informatika, Universitas Pasundan.
 
-Sejak SMP, saya tertarik pada fotografi, penyuntingan video, dan pemrograman. Saat mendokumentasikan acara sekolah, misalnya, saya bisa memperlihatkan besarnya kerumunan lewat foto dari atas atau menonjolkan gerakan tangan para siswa lewat bingkai yang lebih rapat. Kedua sudut pandang itu bisa dilihat dalam karya *Satu Lingkaran* dan *Serentak*.
+Sejak SMP, saya tertarik pada fotografi, penyuntingan video, dan pemrograman. Saat mendokumentasikan acara sekolah, misalnya, saya bisa memperlihatkan besarnya kerumunan lewat foto dari atas atau menonjolkan gerakan tangan para siswa lewat bingkai yang lebih rapat. Kedua sudut pandang itu bisa dilihat dalam karya _Satu Lingkaran_ dan _Serentak_.
 
 Saat membangun portofolio ini, saya belajar menata karya dalam galeri yang bisa disaring berdasarkan kategori. Situs ini juga menjadi proyek front-end yang saya tampilkan di galeri.
 
@@ -45,7 +45,7 @@ Situs ini menggunakan HTML dan CSS tanpa JavaScript maupun kerangka kerja CSS.
 - Tombol **Read More** membuka cerita tambahan pada kartu pengalaman melalui elemen `<details>` dan `<summary>`.
 - Filter **Semua**, **Fotografi**, **Video Editing**, **Dokumentasi**, dan **Front-End** menggunakan tombol radio dan selektor CSS `:checked`.
 - **Lihat Detail** membuka foto atau video beserta deskripsi, peran, dan alat yang digunakan melalui selektor CSS `:target`.
-- Video *Ruang untuk Berbeda* dapat diputar di halaman. Video *Di Balik MPLS 2024* dan *Semangat Classmeet 2024* dapat ditonton melalui tautan Instagram Reels.
+- Video _Ruang untuk Berbeda_ dapat diputar di halaman. Video _Di Balik MPLS 2024_ dan _Semangat Classmeet 2024_ dapat ditonton melalui tautan Instagram Reels.
 - Tata letak menyesuaikan ukuran layar melalui media query pada lebar 1024, 768, dan 520 piksel.
 
 > **Catatan** — Formulir mewajibkan ketiga kolom diisi dan memeriksa format alamat email. Formulir belum terhubung ke layanan pengiriman pesan. Untuk menghubungi saya, gunakan tautan email di bagian [Kontak](#kontak).
@@ -97,18 +97,19 @@ Jika folder proyek sudah tersedia, langsung buka `index.html` di peramban. Untuk
 - **Tipografi** — [Poppins dari Google Fonts](https://fonts.google.com/specimen/Poppins).
 - **Ikon media sosial** — [Bootstrap Icons](https://icons.getbootstrap.com/) dalam format SVG.
 - **Foto** — Foto profil, karya fotografi, dan dokumentasi kegiatan sekolah dari koleksi pribadi.
-- **Video** — *Ruang untuk Berbeda*, [Di Balik MPLS 2024](https://www.instagram.com/reel/C9P8x4ZNfyk/), dan [Semangat Classmeet 2024](https://www.instagram.com/reel/C8o3uOxJPr3/).
+- **Video** — _Ruang untuk Berbeda_, [Di Balik MPLS 2024](https://www.instagram.com/reel/C9P8x4ZNfyk/), dan [Semangat Classmeet 2024](https://www.instagram.com/reel/C8o3uOxJPr3/).
 - **Pratinjau front-end** — Tangkapan layar halaman utama portofolio, tersimpan di `assets/img/portofolio-milady.jpg`.
 
 ## AI Log
 
-| Tanggal | Tool | Untuk apa | Yang saya ambil |
-|---|---|---|---|
-| 2026-12-29 | ChatGPT (Codex) | Menyusun profil berdasarkan jawaban saya | Dua paragraf untuk bagian About tentang latar belakang, minat, dan tujuan saya. |
-| 2026-12-29 | ChatGPT (Codex) | Merangkum pengalaman fotografi, penyuntingan video, dan dokumentasi sekolah | Ringkasan dan teks Read More untuk tiga kartu pengalaman. |
-| 2026-12-29 | ChatGPT (Codex) | Meninjau foto, video lokal, dan gambar sampul video | Judul, deskripsi, dan teks alternatif pada galeri proyek. |
-| 2026-12-29 | ChatGPT (Codex) | Menambahkan proyek front-end dan menguji galeri | Kartu portofolio, tangkapan layar, filter Front-End, dan penyesuaian tampilan detail di laptop serta ponsel. |
-| 2026-12-29 | ChatGPT (Codex) | Menyusun README mengikuti format contoh | Dokumentasi fitur, struktur file, cara menjalankan situs, dan kredit aset. |
+| Tanggal    | Tool    | Untuk apa                                                                   | Yang saya ambil                                                            |
+| ---------- | ------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| 2026-11-29 | Gemini  | Mencari referensi untuk web                                                 | Mengambil referensi warna dan font                                         |
+| 2026-11-30 | ChatGPT | Berdiskusi tentang navbar                                                   | Mengambil refrensi navbar yg di berikan                                    |
+| 2026-12-9  | ChatGPT | Berdiskusi tentang format teks yang akan di gunakan pada section experience | Ringkasan dan teks Read More untuk tiga kartu pengalaman.                  |
+| 2026-12-15 | ChatGPT | Meninjau foto, video lokal, dan gambar sampul video                         | Judul, deskripsi, dan teks alternatif pada galeri proyek.                  |
+| 2026-12-16 | ChatGPT | berdiskusi mengenai element yg tidak di mengerti                            | Mempelajarinya dan memahaminya                                             |
+| 2026-12-29 | ChatGPT | Menyusun README mengikuti format contoh                                     | Dokumentasi fitur, struktur file, cara menjalankan situs, dan kredit aset. |
 
 ## Bonus yang Diklaim
 
